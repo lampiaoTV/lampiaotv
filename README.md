@@ -106,6 +106,3 @@ If you'd like to connect, collaborate, or talk about digital projects, feel free
 
 
 
-<h2>🚀 &nbsp;My GitHub Stats</h2>
-
-![Felipe Rocha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=lampiaotv&show_icons=true&theme=dracula)
